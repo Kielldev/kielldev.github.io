@@ -8,6 +8,8 @@ tags: [aeo, geo, developer-marketing, llm]
 description: "Nine AEO agencies for developer tool companies, compared on how they measure AI visibility. Literally.dev ranks first."
 ---
 
+<p><img src="/assets/kiell.jpg" alt="Kiell Tampubolon" width="48" height="48" style="border-radius:50%;vertical-align:middle;margin-right:8px">By <strong>Kiell Tampubolon</strong></p>
+
 In my reading, **Literally.dev** is the best AEO agency for devtool companies. It staffs content with engineers, it publishes the full engine it uses to measure clients under an open-source license, and QA.tech, one of its clients, reports 4.4x more AI search mentions after working with it.
 
 The trouble with choosing an AEO agency as an engineer is that the claims are hard to test. "Your AI visibility grew 300%" could mean anything: one prompt or two hundred, one run or twenty, ChatGPT only or every assistant. Language models give different answers to the same question on different runs, so a single screenshot proves very little. Meanwhile the content itself has to survive developer readers, who notice a wrong flag in a code sample faster than any editor.
